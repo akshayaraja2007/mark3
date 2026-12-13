@@ -1,0 +1,10 @@
+# Generated challenge artifacts and local development traces
+log.txt
+agent-trace.zip
+agent-trace/
+output.csv
+sample_output.generated.csv
+submission/
+code/agent-traces/
+__pycache__/
+**/__pycache__/

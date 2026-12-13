@@ -1,0 +1,206 @@
+{
+  "starbucks/scheduled-pickup-1094349916323568.mp4": {
+    "inspection_method": "Manually reviewed in VLC from the local MP4; no vision model was used.",
+    "duration_seconds_observed": 10,
+    "observations": [
+      {
+        "start_seconds": 0,
+        "end_seconds": 1,
+        "detail": "Opening: a customer holds a Starbucks drink; on-screen text reads 'Coffee break?'"
+      },
+      {
+        "start_seconds": 5,
+        "end_seconds": 6,
+        "detail": "Phone UI shows \"Pick the time that works for you\" and a pickup-time choice \"3-6 mins or schedule\"."
+      },
+      {
+        "start_seconds": 9,
+        "end_seconds": 10,
+        "detail": "End card reads 'Download the app and join'."
+      }
+    ]
+  },
+  "ikea/free-kit-family-context-1336231831609815.jpg": {
+    "inspection_method": "Manually reviewed from the local image in the contact sheet; no vision model or OCR executable was used.",
+    "observation": "A parent and small child are shown beside furniture; the image headline says 'Anchoring furniture keeps homes safer'."
+  },
+  "ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg": {
+    "inspection_method": "Manually reviewed from the local image in the contact sheet; no vision model or OCR executable was used.",
+    "observation": "A parent with a child near a dresser and anchoring kit; safety message is prominent."
+  },
+  "target/apple-watch-series-12-1413050974101019.jpg": {
+    "inspection_method": "Manually reviewed from the local image in the contact sheet; no vision model or OCR executable was used.",
+    "observation": "A black smartwatch on a clean white product layout; text emphasizes heart-rate accuracy and a new wearable."
+  },
+  "target/airpods-max-product-still-1136690552479592.jpg": {
+    "inspection_method": "Manually reviewed from the local image in the contact sheet; no vision model or OCR executable was used.",
+    "observation": "A centered pair of white over-ear headphones on a plain white background."
+  },
+  "chagee/tiramisu-teas-1-1714832280077078-01.jpg": {
+    "inspection_method": "Manually reviewed from the local image in the contact sheet; no vision model or OCR executable was used.",
+    "observation": "A layered milk-tea drink is centered in a white menu-card layout with flavor copy and a second flavor image."
+  },
+  "chagee/tiramisu-teas-1-1714832280077078-02.jpg": {
+    "inspection_method": "Manually reviewed from the local image in the contact sheet; no vision model or OCR executable was used.",
+    "observation": "Two iced drinks, one green matcha and one brown tea, are presented side by side on a dark menu card."
+  },
+  "chagee/tiramisu-teas-1-1714832280077078-03.jpg": {
+    "inspection_method": "Manually reviewed from the local image in the contact sheet; no vision model or OCR executable was used.",
+    "observation": "A cup with a dark lid is framed against warm patterned colors on an overlapping menu-card design."
+  },
+  "postman/api-platform-guide-908447204974668.jpg": {
+    "inspection_method": "Manually reviewed from the local image in the contact sheet; no vision model or OCR executable was used.",
+    "observation": "Peach-colored guide creative with the headline 'A faster way to tame API sprawl', a platform-engineering subhead, an orange 'Read the guide' CTA, and an illustrated API diagram."
+  },
+  "nvidia/ai-factory-build-1713723466935127.jpg": {
+    "inspection_method": "Manually reviewed from the local image in the contact sheet; no vision model or OCR executable was used.",
+    "observation": "A person stands in a data-center aisle handling a server rack; the hardware demonstration is visible in frame."
+  },
+  "dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg": {
+    "inspection_method": "Manually reviewed from the local image in the contact sheet; no vision model or OCR executable was used.",
+    "observation": "Several colored phone cases are arranged together on a pale background, presenting the product range."
+  },
+  "dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg": {
+    "inspection_method": "Manually reviewed from the local image in the contact sheet; no vision model or OCR executable was used.",
+    "observation": "A person holds a burgundy phone with its case visible, showing the case in use."
+  },
+  "bose/coastal-sport-open-earbuds-2400310990780695.jpg": {
+    "inspection_method": "Manually reviewed from the local image in the contact sheet; no vision model or OCR executable was used.",
+    "observation": "Two lifestyle panels show a person wearing blue open-ear earbuds; the overlay reads 'Flex a cool hue'."
+  },
+  "att/bring-your-phone-video-1001434886017838.mp4": {
+    "inspection_method": "Manually reviewed from locally extracted VLC frames; no vision model or OCR executable was used. Frame timestamp is approximate, mapped from the MP4 sample timing table.",
+    "observations": [
+      {
+        "start_seconds": 3.0,
+        "end_seconds": 4.0,
+        "detail": "Blue AT&T end-card sequence reads ?Same phones. New plan.?"
+      },
+      {
+        "start_seconds": 5.0,
+        "end_seconds": 6.0,
+        "detail": "A hand presents multiple phones over the blue background, then the end-card offer appears."
+      },
+      {
+        "start_seconds": 7.0,
+        "end_seconds": 8.0,
+        "detail": "End card reads AT&T unlimited starting at $25/mo for 4 lines; small terms text is present."
+      }
+    ]
+  },
+  "barnes-and-noble/calico-critters-country-home-1589523562945412.mp4": {
+    "inspection_method": "Manually reviewed from locally extracted VLC frames; no vision model or OCR executable was used. Frame timestamp is approximate, mapped from the MP4 sample timing table.",
+    "observations": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.0,
+        "detail": "Vertical holiday-themed product spot opens on the Calico Critters Country Home playset."
+      },
+      {
+        "start_seconds": 10.0,
+        "end_seconds": 12.0,
+        "detail": "Children play with the house and small animal figures; product use is shown."
+      },
+      {
+        "start_seconds": 26.0,
+        "end_seconds": 28.0,
+        "detail": "A child holds a small figure beside the dollhouse; packaging/product card appears near the end."
+      }
+    ]
+  },
+  "barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4": {
+    "inspection_method": "Manually reviewed from locally extracted VLC frames; no vision model or OCR executable was used. Frame timestamp is approximate, mapped from the MP4 sample timing table.",
+    "observations": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.0,
+        "detail": "Opening shows the Cozy Cottage set outdoors with several small animal figures."
+      },
+      {
+        "start_seconds": 2.0,
+        "end_seconds": 3.0,
+        "detail": "Children interact with the cottage and figures."
+      },
+      {
+        "start_seconds": 5.0,
+        "end_seconds": 6.0,
+        "detail": "Close product view shows the cottage interior and play accessories."
+      }
+    ]
+  },
+  "bose/coastal-quietcomfort-headphones-4530401040552792.mp4": {
+    "inspection_method": "Manually reviewed from locally extracted VLC frames; no vision model or OCR executable was used. Frame timestamp is approximate, mapped from the MP4 sample timing table.",
+    "observations": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.0,
+        "detail": "Product card shows pale blue over-ear headphones and the Coastal Collection label."
+      },
+      {
+        "start_seconds": 2.0,
+        "end_seconds": 3.0,
+        "detail": "A model wears the headphones with the phrase ?Soak up epic sound?."
+      },
+      {
+        "start_seconds": 8.0,
+        "end_seconds": 10.0,
+        "detail": "Product close-up and ?QuietComfort Headphones (2nd Gen)? end-card copy are visible."
+      }
+    ]
+  },
+  "cursor/demo-first-review-1533986461599660.mp4": {
+    "inspection_method": "Manually reviewed from locally extracted VLC frames; no vision model or OCR executable was used. Frame timestamp is approximate, mapped from the MP4 sample timing table.",
+    "observations": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.0,
+        "detail": "Opening is a person seated at a laptop in a home/office setting."
+      },
+      {
+        "start_seconds": 2.0,
+        "end_seconds": 4.0,
+        "detail": "The speaker remains on screen; this sampled shot does not yet show a software UI demonstration."
+      }
+    ]
+  },
+  "amazon/grocery-feeding-a-household-1075967455322605.mp4": {
+    "inspection_method": "Manually reviewed from locally extracted VLC frames; no vision model or OCR executable was used. Frame timestamp is approximate, mapped from the MP4 sample timing table.",
+    "observations": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.0,
+        "detail": "Opening shows a person entering a home with an Amazon Grocery bag."
+      },
+      {
+        "start_seconds": 3.0,
+        "end_seconds": 4.0,
+        "detail": "A phone display shows the Amazon Grocery app with ?Low prices every day?."
+      },
+      {
+        "start_seconds": 6.0,
+        "end_seconds": 8.0,
+        "detail": "Family meal scene with several people at a table; no performance claim is inferred from the imagery."
+      }
+    ]
+  },
+  "cadbury/secret-santa-jeff-15s-1869056634436699.mp4": {
+    "inspection_method": "Manually reviewed from locally extracted VLC frames; no vision model or OCR executable was used. Frame timestamp is approximate, mapped from the MP4 sample timing table.",
+    "observations": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 1.0,
+        "detail": "Cadbury Secret Santa package fills the opening frame."
+      },
+      {
+        "start_seconds": 4.0,
+        "end_seconds": 6.0,
+        "detail": "A postal counter scene shows a person with a purple Secret Santa sign."
+      },
+      {
+        "start_seconds": 8.0,
+        "end_seconds": 10.0,
+        "detail": "Sign copy invites viewers to look out for a poster near them."
+      }
+    ]
+  }
+}
